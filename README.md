@@ -24,7 +24,7 @@ The toolbar icon turns **green** when you're on a supported page, so you always 
 
 ### Step 1 — Download
 
-Download the latest `resume-clicker.zip` from the [Releases](../../releases) page and unzip it to any folder on your computer. Remember where you put it — Chrome needs to access that folder on every launch.
+Download the latest `o-hired.zip` from the [Releases](../../releases) page and unzip it to any folder on your computer. Remember where you put it — Chrome needs to access that folder on every launch.
 
 ### Step 2 — Open Chrome Extensions
 
