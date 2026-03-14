@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "O(hired)",
+  "version": "1.2.0",
+  "description": "Optimal resume boosting on rabota.by and hh.ru",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "https://rabota.by/*",
+    "https://*.rabota.by/*",
+    "https://hh.ru/*",
+    "https://*.hh.ru/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://rabota.by/applicant/resumes*",
+        "https://rabota.by/applicant/my_resumes*",
+        "https://*.rabota.by/applicant/resumes*",
+        "https://*.rabota.by/applicant/my_resumes*",
+        "https://hh.ru/applicant/resumes*",
+        "https://hh.ru/applicant/my_resumes*",
+        "https://*.hh.ru/applicant/resumes*",
+        "https://*.hh.ru/applicant/my_resumes*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

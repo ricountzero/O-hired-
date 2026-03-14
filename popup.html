@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Resume Button Clicker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <span class="logo-icon">⚡</span>
+        <div>
+          <h1>Resume Clicker</h1>
+          <p class="subtitle">rabota.by · hh.ru</p>
+        </div>
+      </div>
+    </header>
+
+    <div id="wrong-page" class="state hidden">
+      <div class="alert alert--warn">
+        <span class="alert-icon">⚠</span>
+        <span>Open a resume page first.<br><small>rabota.by/applicant/resumes<br>rabota.by/applicant/my_resumes<br>hh.ru/applicant/resumes<br>hh.ru/applicant/my_resumes</small></span>
+      </div>
+    </div>
+
+    <div id="main-content" class="state hidden">
+      <div class="field-group">
+        <label for="selector-input">CSS Selector</label>
+        <div class="input-row">
+          <input
+            id="selector-input"
+            type="text"
+            spellcheck="false"
+            placeholder='e.g. button[data-qa="update"]'
+          />
+          <button id="save-btn" class="btn btn--ghost" title="Save selector">💾</button>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label for="delay-input">Delay between clicks (ms)</label>
+        <input id="delay-input" type="number" value="300" min="0" max="5000" step="50" />
+      </div>
+
+      <div id="found-badge" class="badge hidden">
+        <span id="found-count">0</span> button(s) found
+      </div>
+
+      <div class="actions">
+        <button id="scan-btn" class="btn btn--secondary">🔍 Scan</button>
+        <button id="click-btn" class="btn btn--primary" disabled>▶ Click All</button>
+      </div>
+
+      <div id="result" class="result hidden"></div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
