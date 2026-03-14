@@ -57,4 +57,4 @@ If this policy ever changes, the updated version will be published at this URL w
 
 ## Contact
 
-If you have any questions about this privacy policy, please open an issue on the [GitHub repository](../../issues).
+If you have any questions about this privacy policy, please contact us at [o.hired.extension@gmail.com](mailto:o.hired.extension@gmail.com).
