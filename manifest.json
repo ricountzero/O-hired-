@@ -5,7 +5,6 @@
   "description": "Optimal resume boosting on rabota.by and hh.ru",
   "permissions": [
     "activeTab",
-    "scripting",
     "tabs"
   ],
   "background": {
